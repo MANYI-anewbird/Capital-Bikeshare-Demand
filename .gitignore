@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+*.local
+
+# raw ride dumps — too large for git
+data/daily_rent_detail.csv
+data/usage_frequency.csv
+data/final_df.csv
+data/processed_data.csv
+*.csv.gz
